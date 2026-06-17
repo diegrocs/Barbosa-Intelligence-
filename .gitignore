@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build output
+out/
+dist/
+dist-types/
+release/
+*.tsbuildinfo
+
+# Prisma generated client (regenerated on install)
+backend/database/generated/
+node_modules/.prisma/
+
+# Runtime data — never commit user data
+database/*.sqlite
+database/*.sqlite-journal
+database/*.sqlite-wal
+database/*.sqlite-shm
+logs/*.log
+logs/**/*.log
+backups/*.zip
+backups/*.sqlite
+
+# Environment / secrets
+.env.local
+.env.*.local
+.gh_token
+*.token
+gt_token.txt
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
